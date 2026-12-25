@@ -18,10 +18,10 @@ Dự án chỉ mô tả và so sánh, không xây dựng mô hình học máy v�
 
 | Thành viên | Mã số sinh viên | Tài khoản GitHub | Phần việc |
 |---|---|---|---|
-| [Họ tên 1] | [MSSV] | [@tai-khoan] | [vd: Bước 1 và 2: đọc, khám phá, làm sạch dữ liệu] |
-| [Họ tên 2] | [MSSV] | [@tai-khoan] | [vd: Bước 3 và 4: tạo thuộc tính, truy vấn và tổng hợp] |
-| [Họ tên 3] | [MSSV] | [@tai-khoan] | [vd: Bước 5: trực quan hóa và nhận xét biểu đồ] |
-| [Họ tên 4] | [MSSV] | [@tai-khoan] | [vd: báo cáo, slide thuyết trình, README] |
+| Phùng Thị Kiều Trang | A55091 | [vd: Bước 1 và 2: đọc, khám phá, làm sạch dữ liệu] |
+| Lương Ngọc Khánh     | A55118 | [vd: Bước 3 và 4: tạo thuộc tính, truy vấn và tổng hợp] |
+| Phùng Thị Kiều Trang | A55091 | [vd: Bước 5: trực quan hóa và nhận xét biểu đồ] |
+| Lương Ngọc Khánh     | A55118 | [vd: báo cáo, slide thuyết trình, README] |
 
 Mỗi thành viên commit bằng tài khoản riêng. Gợi ý quy ước: mỗi người làm trên một nhánh (`feature/lam-sach`, `feature/truy-van`, `feature/bieu-do`, `docs/bao-cao`), commit nhỏ và có nội dung rõ ràng, ví dụ `Them buoc kiem tra track_id nhieu the loai`, rồi gộp vào nhánh `main` bằng pull request.
 
