@@ -16,7 +16,7 @@ Dự án chỉ mô tả và so sánh, không xây dựng mô hình học máy v�
 
 ## 2. Thành viên và phân công
 
-| Thành viên | Mã số sinh viên | Tài khoản GitHub | Phần việc |
+| Thành viên | Mã số sinh viên | Phần việc |
 |---|---|---|---|
 | Phùng Thị Kiều Trang | A55091 | [vd: Bước 1 và 2: đọc, khám phá, làm sạch dữ liệu] |
 | Lương Ngọc Khánh     | A55118 | [vd: Bước 3 và 4: tạo thuộc tính, truy vấn và tổng hợp] |
